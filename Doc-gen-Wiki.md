@@ -8,3 +8,5 @@ If you want create a new LaTeX template, follow this simple steps:
 go-bindata -o internal/templates/main.go templates//...
 ```
 4. Final step. Change `package main` line to `package templates` in `internal/templates/main.go` file.
+
+# Templates description
